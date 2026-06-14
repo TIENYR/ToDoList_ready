@@ -1,0 +1,4 @@
+Data.db
+session.json
+__pycache__/
+*.pyc
