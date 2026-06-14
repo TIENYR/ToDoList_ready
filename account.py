@@ -154,6 +154,12 @@ def show_account(page, user_id):
         width=560,
         expand=True,
         border_radius=10,
+        gradient=ft.LinearGradient(
+            begin=ft.alignment.top_left, 
+            end=ft.alignment.bottom_right,
+            colors=["#1a1a1a", "#2b2b2b", "#333333"], 
+            stops=[0.0, 0.5, 1.0],
+        ),
     )
 
     # --- КАРТОЧКА ЗАДАЧ ---
@@ -183,6 +189,12 @@ def show_account(page, user_id):
         expand=True,
         border_radius=10,
         padding=20,
+        gradient=ft.LinearGradient(
+            begin=ft.alignment.top_right, 
+            end=ft.alignment.bottom_left,
+            colors=["#1a1a1a", "#2b2b2b", "#333333"], 
+            stops=[0.0, 0.5, 1.0],
+        ),
     )
 
     # --- ВЕРХНЯЯ ПАНЕЛЬ ---
@@ -205,6 +217,12 @@ def show_account(page, user_id):
     full_screen = ft.Container(
         content=ft.Column([upper_bar, main_row]),
         expand=True,
+          gradient=ft.LinearGradient(
+            begin=ft.alignment.top_left, 
+            end=ft.alignment.bottom_right,
+            colors=["#1a1a1a", "#2b2b2b", "#333333"], 
+            stops=[0.0, 0.5, 1.0],
+        ),
     )
     
     load_tasks()
